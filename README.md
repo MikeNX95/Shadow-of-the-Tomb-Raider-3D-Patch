@@ -22,3 +22,6 @@ A stereoscopic 3D patch for *Shadow of the Tomb Raider* that intercepts the game
 
 1. Enable stereoscopic 3D (SBS) in the game's display settings.
 2. Launch the game and press **`Insert`** on your keyboard to open or close the in-game 3D overlay menu.
+
+<img width="573" height="1687" alt="Screenshot 2026-11-29 214703" src="https://github.com/user-attachments/assets/522068f5-1f3e-4bf7-b9d0-b8a0e7f157d3" />
+

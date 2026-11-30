@@ -10,7 +10,6 @@ A stereoscopic 3D patch for *Shadow of the Tomb Raider* that intercepts the game
   * **Interlaced:** `interlaced`, `interlaced_reversed`
   * **Checkerboard:** `checkerboard`, `checkerboard_reversed`
   * **LeiaSR:** Native hardware support
-* **DLSS Compatible:** Works seamlessly with NVIDIA DLSS enabled.
 * **In-Game Overlay:** Adjust stereoscopic 3D settings on the fly via the built-in overlay menu.
 
 ## 📦 Installation
